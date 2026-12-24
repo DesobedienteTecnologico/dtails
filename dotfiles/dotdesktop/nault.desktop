@@ -1,0 +1,11 @@
+[Desktop Entry]
+Comment=A free Nano (XNO) desktop wallet
+Exec=/opt/nault/nault.AppImage
+GenericName=Nault
+Icon=/opt/nault/nault.png
+Name=Nault
+Categories=Finance;Network;Nano;
+StartupNotify=true
+Terminal=false
+Type=Application
+MimeType=x-scheme-handler/nano;

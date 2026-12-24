@@ -290,6 +290,31 @@
         ]
       },
       {
+        "key": "nano",
+        "title": "Nano",
+        "icon": "img/nano.svg",
+        "menu_file": "Nano.menu",
+        "items": [
+          {
+            "name": "Nault",
+            "version": "1.18.2",
+            "size_mb": 111.8,
+            "external_commands": [
+              "wget -q https://github.com/Nault/Nault/releases/download/v{version}/Nault-{version}-Linux.AppImage -P shared_with_chroot",
+              "wget -q -O shared_with_chroot/nault.png https://raw.githubusercontent.com/Nault/Nault/v{version}/desktop-app/assets/icon.png",
+              "cp dotfiles/dotdesktop/nault.desktop shared_with_chroot/"
+            ],
+            "internal_commands": [
+              "mkdir -p /opt/nault/",
+              "cp /tmp/nault.png /opt/nault/nault.png",
+              "cp /tmp/Nault-{version}-Linux.AppImage /opt/nault/nault.AppImage",
+              "chmod +x /opt/nault/nault.AppImage",
+              "cp /tmp/nault.desktop /usr/share/applications/"
+            ]
+          }
+        ]
+      },
+      {
         "key": "communication",
         "title": "Communication",
         "icon": "img/xmpp.svg",

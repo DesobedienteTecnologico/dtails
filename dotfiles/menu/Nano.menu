@@ -1,0 +1,12 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+ "http://www.freedesktop.org/standards/menu-spec/1.0/menu.dtd">
+<Menu>
+  <Name>Applications</Name>
+  <Menu>
+    <Name>Nano</Name>
+    <Directory>Nano.directory</Directory>
+    <Include>
+        <Filename>nault.desktop</Filename>
+    </Include>
+  </Menu>
+</Menu>
